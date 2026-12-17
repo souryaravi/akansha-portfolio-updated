@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Bodoni+Moda:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 16%;
+
+    --primary: 0 0% 16%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 36 8% 90%;
+    --secondary-foreground: 0 0% 16%;
+
+    --muted: 0 0% 95%;
+    --muted-foreground: 0 0% 36%;
+
+    --accent: 36 9% 91%;
+    --accent-foreground: 0 0% 16%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 5% 69%;
+    --input: 40 5% 69%;
+    --ring: 0 0% 16%;
+
+    --radius: 0.75rem;
+
+    --peach: 15 70% 85%;
+    --peach-light: 15 60% 92%;
+    --warm-gray: 0 0% 36%;
+    --nav-color: 0 0% 27%;
+    --sub-color: 0 0% 23%;
+    --work-card-bg: 36 8% 90%;
+    --work-card-stroke: 40 5% 69%;
+    --experience-bg: 0 0% 95%;
+    --dashed-border: 0 0% 11%;
+    --about-bg: 36 9% 91%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .font-handwritten {
+    font-family: 'Caveat', cursive;
+  }
+
+  .font-body {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(hsl(var(--border) / 0.4) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.4) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
